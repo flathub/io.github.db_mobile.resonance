@@ -34,8 +34,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/db-mobile/resonance.git
-        tag: v3.7.0
-        commit: af1eb184fbbd42f179349829f04d6a94b41da687
+        tag: v3.7.1
+        commit: c4410daa265aacdfc8731004fd3807227c016f1e
         x-checker-data:
           type: git
           tag-pattern: '^v(\d+(?:\.\d+)*)$'
